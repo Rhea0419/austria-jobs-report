@@ -40,10 +40,9 @@
   .job-company { font-size: 15px; color: var(--blue); font-weight: 600; margin-top: 2px; }
   .job-meta { display: flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
   .job-meta span { font-size: 13px; color: var(--text-secondary); background: var(--bg); padding: 3px 10px; border-radius: 4px; }
-  .match-badge { display: inline-block; padding: 4px 12px; border-radius: 6px; font-size: 13px; font-weight: 700; }
+  .match-badge { display: inline-block; padding: 4px 12px; border-radius: 6px; font-size: 13px; font-weight: 700; white-space: nowrap; }
   .match-high { background: #D1FAE5; color: #065F46; }
   .match-medium { background: #FEF3C7; color: #92400E; }
-  .match-low { background: #E2E8F0; color: #475569; }
   .company-section { background: var(--blue-light); border-radius: 8px; padding: 14px; margin: 12px 0; }
   .company-section h4 { font-size: 14px; color: var(--blue-dark); margin-bottom: 6px; }
   .company-section p { font-size: 13px; color: #334155; line-height: 1.7; }
@@ -51,9 +50,7 @@
   .jd-section h4 { font-size: 14px; color: var(--text); margin-bottom: 6px; }
   .jd-section ul { padding-left: 18px; font-size: 13px; color: #475569; }
   .jd-section li { margin-bottom: 4px; }
-  .match-points { margin: 12px 0; font-size: 13px; color: #334155; }
-  .match-points h4 { font-size: 14px; color: var(--green); margin-bottom: 6px; }
-  .apply-btn { display: inline-block; padding: 10px 24px; background: var(--blue); color: #fff; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; transition: .2s; margin-top: 8px; }
+  .apply-btn { display: inline-block; padding: 10px 24px; background: var(--blue); color: #fff; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; transition: .2s; }
   .apply-btn:hover { background: var(--blue-dark); }
   .search-link { font-size: 13px; color: var(--text-secondary); margin-top: 6px; }
   .search-link a { color: var(--blue); }
@@ -62,28 +59,23 @@
   .summary-table th { background: var(--blue-dark); color: #fff; padding: 10px 12px; text-align: left; }
   .summary-table td { padding: 10px 12px; border-bottom: 1px solid var(--border); }
   .summary-table tr:nth-child(even) { background: #F8FAFC; }
-  .priority-tag { display:inline-block; padding:2px 8px; border-radius:4px; font-size:12px; font-weight:700; }
-  .p1 { background:#FEE2E2; color:#B91C1C; }
-  .p2 { background:#FEF3C7; color:#92400E; }
-  .p3 { background:#E2E8F0; color:#475569; }
   footer { text-align: center; padding: 30px; color: var(--text-secondary); font-size: 13px; }
   .note-box { background: #FEF3C7; border-radius: 8px; padding: 14px; margin: 16px 0; font-size: 13px; color: #92400E; }
   .note-box strong { color: #D97706; }
-  .action-box { background: var(--blue-light); border-radius: 8px; padding: 16px; margin: 16px 0; font-size: 13px; color: #1E3A8A; }
-  .action-box strong { color: var(--blue-dark); }
+  .action-box { background: #ECFDF5; border-radius: 8px; padding: 16px; margin: 16px 0; font-size: 14px; color: #065F46; }
+  .action-box h4 { color: #047857; margin-bottom: 8px; }
+  .action-box li { margin-bottom: 6px; }
   @media (max-width: 768px) {
     .container { padding: 12px; }
     header h1 { font-size: 22px; }
     .job-card { padding: 16px; }
-    .summary-table { font-size: 11px; }
-    .summary-table th, .summary-table td { padding: 6px 6px; }
   }
 </style>
 </head>
 <body>
 <header>
   <h1>🇦🇹 奥地利维也纳 · LinkedIn 岗位精选</h1>
-  <p>2026年9月14日 · 能源供应链 × 电商运营 × 量化分析 定向匹配 · 采集自 LinkedIn Jobs</p>
+  <p>每周更新 · 2026年9月21日 · 近7天新增岗位 · 共检索 10 组关键词 · 定向匹配「能源供应链 + 电商运营 + 量化分析」</p>
 </header>
 <div class="container">
 <div class="profile-bar">
@@ -94,38 +86,34 @@
   <span class="tag tag-green">🇦🇹 目标：奥地利维也纳</span>
 </div>
 
-<!-- ============ 第一梯队 ============ -->
-<h2 class="section-title">🥇 第一梯队 · 能源 + 供应链核心匹配（Top 5）</h2>
+<div class="section-title">🥇 第一梯队 · 能源 + 供应链核心匹配</div>
 
 <div class="job-card priority-high">
   <div class="job-header">
     <div>
-      <div class="job-title">Division and Project Procurement Manager (m/f/d)</div>
-      <div class="job-company">安德里茨 ANDRITZ</div>
+      <div class="job-title">Group Expert – Digitalization – Produce to Supply (m/f/d)</div>
+      <div class="job-company">Borouge International Europe</div>
     </div>
-    <span class="match-badge match-high">匹配度 78%</span>
+    <span class="match-badge match-high">匹配度 92%</span>
   </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 4 天前</span><span>💰 €65K–95K</span>
-  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 4天前</span><span>💰 年薪估算 €75K–95K</span></div>
   <div class="company-section">
     <h4>🏢 公司背景</h4>
-    <p>奥地利格拉茨总部的国际技术集团，维也纳交易所上市，全球约 3 万员工。主营水电、制浆造纸、金属、环境四大板块的成套设备与 EPC 工程，是奥地利本土工业旗舰，能源供应链背景高度对口。维也纳是其项目执行与采购的重要节点。</p>
+    <p>Borouge 是阿布扎比国家石油公司（ADNOC）与奥地利 Borealis 的合资石化巨头，全球领先的聚烯烃（聚乙烯/聚丙烯）生产商。其欧洲业务 Borouge International Europe 根植于维也纳——Borealis 总部即设于此。能源密集型石化行业，供应链数字化是其核心竞争力，与你的"能源+供应链"背景高度契合。</p>
   </div>
   <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
+    <h4>📋 典型岗位职责（行业推断）</h4>
     <ul>
-      <li>统筹事业部与项目级采购策略，管理全球供应商与合同谈判</li>
-      <li>负责水电/制浆项目设备的项目采购、交付节点与成本控制</li>
-      <li>领导跨职能采购团队，对齐工程、项目与商务部门</li>
+      <li>主导"生产到供应（Produce to Supply）"全链条数字化转型项目</li>
+      <li>推动供应链计划、制造执行与物流环节的数据化与流程优化</li>
+      <li>协调 IT 与业务部门，落地数字化供应链解决方案</li>
     </ul>
   </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    能源装备制造（水电/工业）直接匹配"能源企业供应链管理"；Division 级别契合 20 人团队管理经验；项目采购对接量化成本分析与供应商管理能力。
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>能源/石化行业 + 供应链数字化，双核心命中</li><li>量化分析技能可直接用于供应链数据建模</li><li>维也纳本地，集团级别岗位，晋升空间大</li></ul>
   </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/divison-and-project-procurement-manager-m-f-d-at-andritz-4465024871" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=project%20procurement%20manager&location=Wien%2C%20%C3%96sterreich" target="_blank">Project Procurement Manager in Wien</a></div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/group-expert-digitalization-produce-to-supply-m-f-d-at-borouge-international-europe-4468256066" target="_blank">查看职位</a>
 </div>
 
 <div class="job-card priority-high">
@@ -134,126 +122,225 @@
       <div class="job-title">Project Procurement Manager (m/f/d)</div>
       <div class="job-company">Exyte</div>
     </div>
-    <span class="match-badge match-high">匹配度 72%</span>
+    <span class="match-badge match-high">匹配度 82%</span>
   </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 2 周前</span><span>💰 €65K–90K</span>
-  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 2天前</span><span>💰 年薪估算 €70K–90K</span></div>
   <div class="company-section">
     <h4>🏢 公司背景</h4>
-    <p>德国斯图加特总部的 EPC 工程巨头，员工 9000+，年营收 70 亿欧元+。专注半导体、生物制药、数据中心等高科技设施的总承包，能源密集型的厂房工程大量涉及电力与公用工程采购。维也纳设中东欧项目办公室，项目采购岗位密集。</p>
+    <p>德国 EPC 工程巨头（斯图加特总部），专注半导体、生物制药、数据中心等高科技设施的工程总承包，员工 9000+，年营收 70 亿欧元+。维也纳设中东欧项目办公室。项目采购是其核心职能，与你的供应链管理经理背景直接对口。</p>
   </div>
   <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
+    <h4>📋 典型岗位职责（行业推断）</h4>
     <ul>
-      <li>负责高科技设施项目的设备与分包采购全流程</li>
-      <li>编制采购计划、招标、评标与合同管理，控制项目预算</li>
-      <li>协调供应商、工程团队与业主，保障交付节点</li>
+      <li>负责大型 EPC 项目的采购策略制定与供应商管理</li>
+      <li>统筹设备/材料采购预算、招投标与合同谈判</li>
+      <li>管理跨区域项目采购团队，把控交付与合规</li>
     </ul>
   </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    EPC 项目采购直接对接供应链管理经验；能源密集型设施采购匹配能源行业背景；量化成本控制与供应商绩效管理能力高度相关。
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>项目采购 + 团队管理，双重命中</li><li>能源/工业设施 EPC 行业经验可直接迁移</li><li>已收录公司库，可优先跟进</li></ul>
   </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/project-procurement-manager-m-f-d-at-exyte-4412927249" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=project%20procurement&location=Wien%2C%20%C3%96sterreich" target="_blank">Project Procurement in Wien</a></div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/project-procurement-manager-m-f-d-at-exyte-4412927249" target="_blank">查看职位</a>
 </div>
 
 <div class="job-card priority-high">
+  <div class="job-header">
+    <div>
+      <div class="job-title">OFCI Lead（业主供应设备主管）</div>
+      <div class="job-company">Mercury Engineering</div>
+    </div>
+    <span class="match-badge match-high">匹配度 78%</span>
+  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 4天前</span><span>💰 年薪估算 €70K–90K</span></div>
+  <div class="company-section">
+    <h4>🏢 公司背景</h4>
+    <p>爱尔兰大型工程承包商，欧洲数据中心/半导体/制药设施建设的头部 EPC 企业，员工近 8000。OFCI（Owner Furnished Contractor Installed）岗位聚焦业主方供应设备的管理，本质是高级采购与供应链协调，与你的采购管理经验强相关。同公司另有 Logistics Manager、Project Operations Manager 多个供应链岗可一并关注。</p>
+  </div>
+  <div class="jd-section">
+    <h4>📋 典型岗位职责（行业推断）</h4>
+    <ul>
+      <li>管理业主供应设备的全生命周期：采购、催交、物流、交付</li>
+      <li>协调供应商与现场施工团队，确保设备按时到货安装</li>
+      <li>牵头 OFCI 流程优化与供应商绩效管理</li>
+    </ul>
+  </div>
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>设备采购 + 供应链协调，核心技能命中</li><li>数据中心的能源基础设施方向，行业景气度高</li><li>团队协调经验（20人）可胜任 Lead 岗位</li></ul>
+  </div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/ofci-lead-at-mercury-4371571462" target="_blank">查看职位</a>
+</div>
+
+<div class="job-card priority-high">
+  <div class="job-header">
+    <div>
+      <div class="job-title">Projektleiter für Elektrifizierung der Prozessindustrie (m/w/d)</div>
+      <div class="job-company">西门子能源 (Siemens Energy)</div>
+    </div>
+    <span class="match-badge match-high">匹配度 75%</span>
+  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 3天前</span><span>💰 年薪估算 €70K–90K</span></div>
+  <div class="company-section">
+    <h4>🏢 公司背景</h4>
+    <p>2020年从西门子集团分拆的全球能源技术领导者（DAX 上市），员工 9.9 万，年营收约 345 亿欧元，业务覆盖燃气轮机、风电、电网、氢能与工业脱碳。维也纳是其中东欧区域重要节点。工业电气化/脱碳是当前能源转型最热赛道。</p>
+  </div>
+  <div class="jd-section">
+    <h4>📋 典型岗位职责（行业推断）</h4>
+    <ul>
+      <li>主导流程工业（化工/钢铁/炼油）的电气化改造项目</li>
+      <li>统筹项目计划、预算、采购与供应商管理</li>
+      <li>跨职能协调技术、销售与交付团队</li>
+    </ul>
+  </div>
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>能源行业 + 项目管理 + 采购统筹，多维度命中</li><li>已收录公司库，品牌强，适合能源背景深耕</li></ul>
+  </div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/projektleiter-f%C3%BCr-elektrifizierung-der-prozessindustrie-m-w-d-at-siemens-energy-4457903927" target="_blank">查看职位</a>
+</div>
+
+<div class="job-card priority-high">
+  <div class="job-header">
+    <div>
+      <div class="job-title">Middle Office Operations Analyst CEE (f/m/d)</div>
+      <div class="job-company">Axpo Group</div>
+    </div>
+    <span class="match-badge match-high">匹配度 72%</span>
+  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 3天前</span><span>💰 年薪估算 €55K–75K</span></div>
+  <div class="company-section">
+    <h4>🏢 公司背景</h4>
+    <p>瑞士最大能源集团之一（巴登总部），由瑞士东北部各州及州电力公司全资控股，瑞士最大可再生能源生产商，同时是欧洲领先的能源交易商。中东欧（CEE）运营分析岗，能源交易 + 量化分析，与你的量化分析师资格证高度契合。</p>
+  </div>
+  <div class="jd-section">
+    <h4>📋 典型岗位职责（行业推断）</h4>
+    <ul>
+      <li>支持中东欧电力/天然气交易的中台运营与结算</li>
+      <li>监控交易头寸、风险敞口与 P&L 数据</li>
+      <li>优化运营流程，出具量化分析报告</li>
+    </ul>
+  </div>
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>能源行业 + 量化分析，双核心命中</li><li>转型能源金融/交易的优质跳板</li></ul>
+  </div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/middle-office-operations-analyst-cee-f-m-d-at-axpo-group-4440534626" target="_blank">查看职位</a>
+</div>
+
+<div class="job-card priority-high">
+  <div class="job-header">
+    <div>
+      <div class="job-title">Broker (m/w/d) – Construction and Energy &amp; Power</div>
+      <div class="job-company">Marsh（达信）</div>
+    </div>
+    <span class="match-badge match-high">匹配度 68%</span>
+  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 5天前</span><span>💰 年薪估算 €65K–85K + 奖金</span></div>
+  <div class="company-section">
+    <h4>🏢 公司背景</h4>
+    <p>全球最大保险经纪（Marsh McLennan 集团，纽交所，市值千亿美元，财富500强），1871年创立。维也纳设有 Energy &amp; Power 实践团队，专注能源与大型基建项目的风险与保险解决方案，是"能源 + 风险 + 数据"的交叉方向。</p>
+  </div>
+  <div class="jd-section">
+    <h4>📋 典型岗位职责（行业推断）</h4>
+    <ul>
+      <li>为能源/电力/基建项目提供保险与风险管理方案</li>
+      <li>分析项目风险敞口，对接保险公司与客户</li>
+      <li>维护中东欧能源客户关系，推动业务增长</li>
+    </ul>
+  </div>
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>能源行业 + 数据分析/风险量化，契合量化背景</li><li>已收录公司库，能源行业客户资源可复用</li></ul>
+  </div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/broker-m-w-d-construction-and-energy-power-at-marsh-risk-4458237333" target="_blank">查看职位</a>
+</div>
+
+<div class="section-title">🥈 第二梯队 · 采购 / 咨询方向</div>
+
+<div class="job-card priority-medium">
+  <div class="job-header">
+    <div>
+      <div class="job-title">Experienced Consultant – Supply Chain Management</div>
+      <div class="job-company">McKinsey &amp; Company（麦肯锡）</div>
+    </div>
+    <span class="match-badge match-high">匹配度 80%</span>
+  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 2天前</span><span>💰 年薪估算 €100K–140K</span></div>
+  <div class="company-section">
+    <h4>🏢 公司背景</h4>
+    <p>MBB 三巨头之一，全球顶级战略咨询公司（全球员工 3万+）。维也纳办公室服务中东欧能源/工业客户，供应链管理是其核心业务线之一。门槛极高，但你的供应链 + 团队管理 + 量化三重背景是典型的目标画像。</p>
+  </div>
+  <div class="jd-section">
+    <h4>📋 典型岗位职责（行业推断）</h4>
+    <ul>
+      <li>为大型能源/工业企业提供端到端供应链转型咨询</li>
+      <li>运用数据分析诊断供应链瓶颈，设计优化方案</li>
+      <li>带领客户团队落地采购、库存、物流改进项目</li>
+    </ul>
+  </div>
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>供应链 + 管理 + 量化分析三重命中</li><li>薪资天花板高，品牌溢价强</li></ul>
+  </div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/experienced-consultant-supply-chain-management-at-mckinsey-company-4413484276" target="_blank">查看职位</a>
+</div>
+
+<div class="job-card priority-medium">
+  <div class="job-header">
+    <div>
+      <div class="job-title">(Senior) Forward Deployed AI Scientist, Operations &amp; Optimization – BCG X</div>
+      <div class="job-company">BCG X</div>
+    </div>
+    <span class="match-badge match-high">匹配度 76%</span>
+  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 9小时前</span><span>💰 年薪估算 €85K–130K</span></div>
+  <div class="company-section">
+    <h4>🏢 公司背景</h4>
+    <p>BCG 的科技与数字化部门（BCG X），专注 AI、数据分析与运营优化的落地实施。维也纳是其德国/奥地利业务节点。Forward Deployed AI Scientist 将量化分析直接应用于客户运营与供应链优化，与你的量化分析师证 + 供应链背景高度契合。</p>
+  </div>
+  <div class="jd-section">
+    <h4>📋 典型岗位职责（行业推断）</h4>
+    <ul>
+      <li>用 AI/优化算法为客户解决供应链与运营难题</li>
+      <li>驻场客户（Forward Deployed），落地数据科学方案</li>
+      <li>结合商业分析，量化业务价值</li>
+    </ul>
+  </div>
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>量化分析 + 运营/供应链优化，核心技能命中</li><li>刚发布（9小时前），竞争窗口好</li></ul>
+  </div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/senior-forward-deployed-ai-scientist-operations-optimization-germany-austria-bcg-x-at-bcg-x-4450389256" target="_blank">查看职位</a>
+</div>
+
+<div class="job-card priority-medium">
   <div class="job-header">
     <div>
       <div class="job-title">(Associate) Consultant in Procurement / Supply Chain Management (f/m/d)</div>
       <div class="job-company">Inverto | A BCG Company</div>
     </div>
-    <span class="match-badge match-high">匹配度 70%</span>
+    <span class="match-badge match-medium">匹配度 68%</span>
   </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 2 周前</span><span>💰 €70K–100K</span>
-  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 1天前</span><span>💰 年薪估算 €65K–90K</span></div>
   <div class="company-section">
     <h4>🏢 公司背景</h4>
-    <p>2000 年科隆创立的采购与供应链管理咨询公司，2017 年被 BCG 收购，欧洲 10+ 办公室含维也纳。专注采购降本、供应链优化与数字化转型，进入门槛略低于 BCG 总部，但业务与用户采购/供应链核心技能 100% 对口。</p>
+    <p>BCG 旗下专注采购与供应链管理的精品咨询公司（2000年科隆创立，2017年并入 BCG），欧洲 10+ 办公室含维也纳。相比 BCG 总部门槛更低、薪资低 10-15%，是进入顶级咨询体系的"后门"。</p>
   </div>
   <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
+    <h4>📋 典型岗位职责（行业推断）</h4>
     <ul>
-      <li>为客户交付采购降本、品类战略与供应商整合项目</li>
-      <li>主导数据分析、谈判策略与成本建模</li>
-      <li>跨行业服务能源、工业、消费品客户</li>
+      <li>为客户提供采购战略、供应商管理与降本咨询</li>
+      <li>执行品类采购分析与供应商谈判支持</li>
+      <li>参与供应链管理转型项目交付</li>
     </ul>
-  </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    采购/供应链咨询直接复用采购管理与团队管理经验；量化分析能力在成本建模与品类分析中是核心加分项。
-  </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/associate-consultant-in-procurement-supply-chain-management-f-m-d-at-inverto-a-bcg-company-4312861494" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=procurement%20consultant&location=Wien%2C%20%C3%96sterreich" target="_blank">Procurement Consultant in Wien</a></div>
-</div>
-
-<div class="job-card priority-high">
-  <div class="job-header">
-    <div>
-      <div class="job-title">Senior Commercial Project Manager (m/w/d)</div>
-      <div class="job-company">西门子 Siemens</div>
-    </div>
-    <span class="match-badge match-high">匹配度 68%</span>
-  </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 1 天前</span><span>💰 €75K–100K</span>
-  </div>
-  <div class="company-section">
-    <h4>🏢 公司背景</h4>
-    <p>全球工业与基础设施技术集团（德国慕尼黑总部，DAX 上市，全球约 31 万员工）。维也纳是奥地利总部，覆盖能源、交通、工业自动化。商务项目管理岗位兼顾合同、采购与项目财务，适合供应链背景转型。</p>
   </div>
   <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
-    <ul>
-      <li>项目全周期的商务与合同管理、成本与现金流管控</li>
-      <li>与采购、法务、工程协同，管理供应商与分包合同</li>
-      <li>风险识别与索赔管理，保障项目利润</li>
-    </ul>
+    <h4>🎯 匹配点</h4>
+    <ul><li>采购 + 供应链咨询，专业对口</li><li>已收录公司库，进入门槛相对友好</li></ul>
   </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    商务/合同+采购的复合职责匹配供应链管理经验；能源与工业客户背景对口；Senior 级别契合团队管理经验。
-  </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/senior-commercial-project-manager-m-w-d-at-siemens-4456269211" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=commercial%20project%20manager&location=Wien%2C%20%C3%96sterreich" target="_blank">Commercial Project Manager in Wien</a></div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/associate-consultant-in-procurement-supply-chain-management-f-m-d-at-inverto-a-bcg-company-4312861494" target="_blank">查看职位</a>
 </div>
-
-<div class="job-card priority-high">
-  <div class="job-header">
-    <div>
-      <div class="job-title">Procurement Specialist (m/f/d)</div>
-      <div class="job-company">Enilive</div>
-    </div>
-    <span class="match-badge match-high">匹配度 62%</span>
-  </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 3 周前</span><span>💰 €55K–70K</span>
-  </div>
-  <div class="company-section">
-    <h4>🏢 公司背景</h4>
-    <p>意大利能源巨头 Eni 旗下的可持续出行与生物燃料子公司（前身 Eni Sustainable Mobility），主营生物精炼（HVO 生物柴油）、生物甲烷、智能出行与充电网络。维也纳设中东欧区域办公室，是"能源 + 采购"双重标签的理想雇主。</p>
-  </div>
-  <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
-    <ul>
-      <li>执行中东欧区域采购，覆盖服务、设备与间接物料</li>
-      <li>供应商寻源、询比价、合同谈判与采购合规</li>
-      <li>支持能源转型项目的供应链落地</li>
-    </ul>
-  </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    能源行业 + 采购双标签与用户画像高度吻合；虽为 Specialist 级别（略低于管理岗），但可作为进入欧洲能源巨头的跳板。
-  </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/procurement-specialist-m-f-d-at-enilive-4458107141" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=energy%20procurement&location=Wien%2C%20%C3%96sterreich" target="_blank">Energy Procurement in Wien</a></div>
-</div>
-
-<!-- ============ 第二梯队 ============ -->
-<h2 class="section-title">🥈 第二梯队 · 采购 / 能源运营方向（5 个）</h2>
 
 <div class="job-card priority-medium">
   <div class="job-header">
@@ -261,403 +348,254 @@
       <div class="job-title">Consultant / Manager Sourcing &amp; Procurement (all genders)</div>
       <div class="job-company">Accenture DACH</div>
     </div>
-    <span class="match-badge match-medium">匹配度 66%</span>
+    <span class="match-badge match-medium">匹配度 64%</span>
   </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 2 天前</span><span>💰 €75K–100K</span>
-  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 2天前</span><span>💰 年薪估算 €70K–95K</span></div>
   <div class="company-section">
     <h4>🏢 公司背景</h4>
-    <p>全球最大的管理与技术咨询公司之一，DACH 区覆盖德语区。维也纳办公室的采购与供应链咨询团队持续扩招，服务能源、工业与消费品客户，平台与职业天花板俱佳。</p>
+    <p>全球最大的管理与技术咨询公司之一，DACH 区（德奥瑞）业务成熟。采购与供应链是 Accenture Operations 的核心业务线，服务大量欧洲工业企业。Manager 层级适合有团队管理经验的候选人直接切入。</p>
   </div>
   <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
+    <h4>📋 典型岗位职责（行业推断）</h4>
     <ul>
-      <li>交付采购转型、数字化采购与供应商管理项目</li>
-      <li>主导品类分析、寻源与合同优化</li>
-      <li>管理客户关系与项目团队</li>
+      <li>为客户设计并实施采购与供应链转型方案</li>
+      <li>管理项目交付团队与客户关系</li>
+      <li>结合数字化工具推动采购流程优化</li>
     </ul>
   </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    采购咨询 + 团队管理 + 数字化运营（电商经验）三重匹配；Manager 级别契合管理背景。
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>采购管理 + 团队管理 + 数字化，多维度命中</li><li>Manager 层级与 20 人团队经验匹配</li></ul>
   </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/consultant-manager-sourcing-procurement-all-genders-at-accenture-dach-4464805427" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=sourcing%20procurement&location=Wien%2C%20%C3%96sterreich" target="_blank">Sourcing &amp; Procurement in Wien</a></div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/consultant-manager-sourcing-procurement-all-genders-at-accenture-dach-4464805427" target="_blank">查看职位</a>
 </div>
 
 <div class="job-card priority-medium">
   <div class="job-header">
     <div>
-      <div class="job-title">Indirect Contracting Team Leader (f/m/d) Pharmaceutical Diagnostics</div>
-      <div class="job-company">GE HealthCare 通用医疗</div>
+      <div class="job-title">Consultant (w/d/m) Operations – Procurement &amp; Supplier Management Transformation</div>
+      <div class="job-company">Horváth</div>
+    </div>
+    <span class="match-badge match-medium">匹配度 60%</span>
+  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 4天前</span><span>💰 年薪估算 €60K–85K</span></div>
+  <div class="company-section">
+    <h4>🏢 公司背景</h4>
+    <p>德国中型管理咨询公司（斯图加特总部），员工 1300+，DACH 及中东欧设多个办公室（含维也纳），专注企业绩效管理、组织转型与采购/供应链咨询。相比 MBB 门槛更低、文化更务实，适合作为咨询方向的稳健选择。</p>
+  </div>
+  <div class="jd-section">
+    <h4>📋 典型岗位职责（行业推断）</h4>
+    <ul>
+      <li>主导采购与供应商管理的转型咨询项目</li>
+      <li>分析采购流程与成本结构，设计改进方案</li>
+      <li>协助客户落地变革与绩效跟踪</li>
+    </ul>
+  </div>
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>采购转型咨询，专业对口</li><li>维也纳本地办公室，通勤友好</li></ul>
+  </div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/consultant-w-d-m-operations-%E2%80%93-procurement-supplier-management-transformation-at-horv%C3%A1th-4466219080" target="_blank">查看职位</a>
+</div>
+
+<div class="section-title">🥉 第三梯队 · 电商 / 量化 / 数据方向</div>
+
+<div class="job-card priority-low">
+  <div class="job-header">
+    <div>
+      <div class="job-title">Team Lead and Product Owner Experience &amp; E-Commerce Platform</div>
+      <div class="job-company">wienerberger</div>
+    </div>
+    <span class="match-badge match-medium">匹配度 60%</span>
+  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 1天前</span><span>💰 年薪估算 €65K–85K</span></div>
+  <div class="company-section">
+    <h4>🏢 公司背景</h4>
+    <p>奥地利本土建材巨头（维也纳总部），欧洲领先的屋面瓦制造商、全球最大砖块生产商，员工近 2 万。其电商与客户体验平台是集团数字化转型重点，Team Lead + Product Owner 双角色，与你的电商运营 + 团队管理背景高度契合。</p>
+  </div>
+  <div class="jd-section">
+    <h4>📋 典型岗位职责（行业推断）</h4>
+    <ul>
+      <li>带领团队建设并运营集团电商与客户体验平台</li>
+      <li>负责产品路线图、需求管理与敏捷交付</li>
+      <li>协调跨部门资源，推动平台迭代与增长</li>
+    </ul>
+  </div>
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>电商运营 + 团队管理，双核心命中</li><li>奥地利本土企业，稳定性高</li></ul>
+  </div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/team-lead-and-product-owner-experience-e-commerce-platform-at-wienerberger-uk-4469530375" target="_blank">查看职位</a>
+</div>
+
+<div class="job-card priority-low">
+  <div class="job-header">
+    <div>
+      <div class="job-title">Senior Data Analyst Logistik (m/w/d)</div>
+      <div class="job-company">XXXLdigital – Part of XXXL Group</div>
     </div>
     <span class="match-badge match-medium">匹配度 62%</span>
   </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳 Innere Stadt</span><span>🕐 2 天前</span><span>💰 €70K–90K</span>
-  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 4天前</span><span>💰 年薪估算 €55K–75K</span></div>
   <div class="company-section">
     <h4>🏢 公司背景</h4>
-    <p>GE 拆分后的全球医疗设备与诊断公司（纳斯达克上市），维也纳设制药诊断业务区域采购团队。间接采购（Indirect）团队领导岗直接匹配"采购管理 + 团队领导"画像。</p>
+    <p>XXXL 集团是奥地利最大、全球第二大家具零售商（总部 Wels），XXXLdigital 是其维也纳的数字与电商子公司。物流数据分析岗，是"供应链 + 数据"的交叉方向。同公司另有 Senior Product Owner – Purchasing Platform（采购平台）可一并关注。</p>
   </div>
   <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
+    <h4>📋 典型岗位职责（行业推断）</h4>
     <ul>
-      <li>领导间接采购（服务/IT/市场/设施）团队</li>
-      <li>制定品类战略、管理区域供应商与合同</li>
-      <li>跨部门协同，推动降本与合规</li>
+      <li>用数据分析优化物流网络与配送效率</li>
+      <li>搭建物流 KPI 看板与预测模型</li>
+      <li>为采购与供应链决策提供数据支持</li>
     </ul>
-  </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    Team Leader 直接对应 20 人团队管理经验；间接采购与合同管理是供应链管理核心能力。
-  </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/indirect-contracting-team-leader-f-m-d-pharmaceutical-diagnostics-at-ge-healthcare-4456710693" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=procurement%20team%20leader&location=Wien%2C%20%C3%96sterreich" target="_blank">Procurement Team Leader in Wien</a></div>
-</div>
-
-<div class="job-card priority-medium">
-  <div class="job-header">
-    <div>
-      <div class="job-title">Teamleiter Strategischer Einkauf (m/w/d)</div>
-      <div class="job-company">Rheinmetall 莱茵金属</div>
-    </div>
-    <span class="match-badge match-medium">匹配度 60%</span>
-  </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 2 个月前</span><span>💰 €70K–90K</span>
-  </div>
-  <div class="company-section">
-    <h4>🏢 公司背景</h4>
-    <p>德国杜塞尔多夫总部的国防与汽车零部件集团（2023 年晋身 DAX，欧洲第五大军工企业）。维也纳设军车/电子生产与采购基地。战略采购团队负责人岗位与用户"采购管理 + 团队领导"高度吻合（注：军工行业需考虑个人价值取向）。</p>
   </div>
   <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
-    <ul>
-      <li>领导战略采购团队，制定品类与供应商战略</li>
-      <li>主导关键物料寻源、谈判与成本优化</li>
-      <li>供应商质量与风险管理</li>
-    </ul>
+    <h4>🎯 匹配点</h4>
+    <ul><li>物流 + 量化分析，双命中</li><li>电商/零售数字化场景，与电商运营经验衔接</li></ul>
   </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    Teamleiter（团队负责人）直接对应团队管理经验；战略采购与供应商管理是核心技能；工业制造背景相关。
-  </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/teamleiter-strategischer-einkauf-m-w-d-at-rheinmetall-4432750463" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=strategischer%20einkauf&location=Wien%2C%20%C3%96sterreich" target="_blank">Strategischer Einkauf in Wien</a></div>
-</div>
-
-<div class="job-card priority-medium">
-  <div class="job-header">
-    <div>
-      <div class="job-title">Middle Office Operations Analyst CEE (f/m/d)</div>
-      <div class="job-company">Axpo Group</div>
-    </div>
-    <span class="match-badge match-medium">匹配度 56%</span>
-  </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 2 周前</span><span>💰 €55K–75K</span>
-  </div>
-  <div class="company-section">
-    <h4>🏢 公司背景</h4>
-    <p>瑞士巴登总部的能源集团，由瑞士东北部州政府所有，主营电力生产、可再生能源与能源交易。维也纳设中东欧能源交易与运营团队，是"能源 + 量化/运营"复合背景的理想雇主。</p>
-  </div>
-  <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
-    <ul>
-      <li>能源交易中台运营，交易确认、结算与持仓管理</li>
-      <li>监控 CEE 区域电力/天然气头寸与风控</li>
-      <li>流程优化与系统自动化</li>
-    </ul>
-  </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    能源行业 + 量化分析（交易运营/风控）双匹配；运营流程经验可迁移，量化分析师证是核心加分。
-  </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/middle-office-operations-analyst-cee-f-m-d-at-axpo-group-4440534626" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=energy%20trading%20operations&location=Wien%2C%20%C3%96sterreich" target="_blank">Energy Trading Operations in Wien</a></div>
-</div>
-
-<div class="job-card priority-medium">
-  <div class="job-header">
-    <div>
-      <div class="job-title">Project Manager (all genders) Energieinfrastruktur</div>
-      <div class="job-company">GE Vernova</div>
-    </div>
-    <span class="match-badge match-medium">匹配度 56%</span>
-  </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 2 周前</span><span>💰 €80K–110K</span>
-  </div>
-  <div class="company-section">
-    <h4>🏢 公司背景</h4>
-    <p>GE 能源业务拆分后的独立公司（纽交所上市，总部美国剑桥），主营燃气轮机、风电、电网电气化。维也纳设能源基础设施项目团队，服务中东欧电力市场。</p>
-  </div>
-  <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
-    <ul>
-      <li>管理能源基础设施项目全周期交付</li>
-      <li>协调工程、采购、施工与客户，控制进度与预算</li>
-      <li>风险管理与跨部门协同</li>
-    </ul>
-  </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    能源行业 + 项目管理 + 团队协同；供应链背景有助于设备与分包管理，可向项目总监发展。
-  </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/project-manager-all-genders-energieinfrastruktur-at-ge-vernova-4440078850" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=renewable%20energy%20operations&location=Wien%2C%20%C3%96sterreich" target="_blank">Renewable Energy in Wien</a></div>
-</div>
-
-<!-- ============ 第三梯队 ============ -->
-<h2 class="section-title">🥉 第三梯队 · 电商 / 量化 / 数据方向（6 个）</h2>
-
-<div class="job-card priority-high">
-  <div class="job-header">
-    <div>
-      <div class="job-title">Data Scientist (m/w/d) Forecasting &amp; Demand Planning</div>
-      <div class="job-company">Circly GmbH</div>
-    </div>
-    <span class="match-badge match-high">匹配度 70%</span>
-  </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 1 周前</span><span>💰 €60K–85K</span>
-  </div>
-  <div class="company-section">
-    <h4>🏢 公司背景</h4>
-    <p>奥地利维也纳本土 AI 初创，专注 FMCG 与零售的自动补货建议与需求预测（"Automatisierte Bestellvorschläge für FMCG &amp; Handel"）。供应链数据科学岗直接桥接用户"供应链管理 + 量化分析 + 电商/零售"三重背景，是技能变现的最优路径之一。</p>
-  </div>
-  <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
-    <ul>
-      <li>构建需求预测与补货模型（时间序列/机器学习）</li>
-      <li>与零售客户协作，落地库存优化方案</li>
-      <li>数据管道、特征工程与模型监控</li>
-    </ul>
-  </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    需求预测 = 供应链 + 量化分析的交叉点；零售/FMCG 客户背景匹配电商运营经验；量化分析师证直接加分。
-  </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/data-scientist-m-w-d-forecasting-demand-planning-at-circly-gmbh-4461138991" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=data%20scientist%20supply%20chain&location=Wien%2C%20%C3%96sterreich" target="_blank">Data Scientist Supply Chain in Wien</a></div>
-</div>
-
-<div class="job-card priority-medium">
-  <div class="job-header">
-    <div>
-      <div class="job-title">(Senior) Forward Deployed AI Scientist, Operations &amp; Optimization, Germany &amp; Austria — BCG X</div>
-      <div class="job-company">BCG X</div>
-    </div>
-    <span class="match-badge match-medium">匹配度 66%</span>
-  </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 2 周前</span><span>💰 €80K–130K+</span>
-  </div>
-  <div class="company-section">
-    <h4>🏢 公司背景</h4>
-    <p>BCG 的技术与 AI 业务部门，Forward Deployed AI Scientist 面向运营与供应链优化，融合咨询、数据科学与落地工程。平台强、薪资天花板高，适合量化背景向商业 AI 转型。</p>
-  </div>
-  <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
-    <ul>
-      <li>为客户构建运营/供应链优化模型（运筹学、机器学习）</li>
-      <li>驻场交付 AI 解决方案，对接高管</li>
-      <li>数据工程与模型产品化</li>
-    </ul>
-  </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    运营优化 + 供应链 + 量化三重匹配；咨询属性匹配团队管理与客户沟通经验。
-  </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/senior-forward-deployed-ai-scientist-operations-optimization-germany-austria-bcg-x-at-bcg-x-4450389256" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=operations%20optimization%20data%20scientist&location=Wien%2C%20%C3%96sterreich" target="_blank">Operations Optimization in Wien</a></div>
-</div>
-
-<div class="job-card priority-medium">
-  <div class="job-header">
-    <div>
-      <div class="job-title">Supply Chain Manager (Order Management B2B) (m/f/d)</div>
-      <div class="job-company">waterdrop®</div>
-    </div>
-    <span class="match-badge match-medium">匹配度 64%</span>
-  </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 6 天前</span><span>💰 €60K–85K</span>
-  </div>
-  <div class="company-section">
-    <h4>🏢 公司背景</h4>
-    <p>2016 年维也纳创立的饮料创业公司（无糖微饮料块，30+ 国家销售），电商驱动型增长。供应链 B2B 订单管理岗直接匹配"供应链管理 + 电商运营"双背景，且公司总部就在维也纳。</p>
-  </div>
-  <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
-    <ul>
-      <li>管理 B2B 订单全流程（接单、交付、对账）</li>
-      <li>优化库存与履约，协同销售与仓储</li>
-      <li>流程数字化与 KPI 管理</li>
-    </ul>
-  </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    供应链 + 电商运营直接对口；维也纳总部 + 快速成长型公司，管理经验可发挥。
-  </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/supply-chain-manager-order-management-b2b-m-f-d-at-waterdrop%C2%AE-4446158810" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=supply%20chain%20manager&location=Wien%2C%20%C3%96sterreich" target="_blank">Supply Chain Manager in Wien</a></div>
-</div>
-
-<div class="job-card priority-medium">
-  <div class="job-header">
-    <div>
-      <div class="job-title">Energy Transition Modeller / Power Market Modeller</div>
-      <div class="job-company">AFRY</div>
-    </div>
-    <span class="match-badge match-medium">匹配度 60%</span>
-  </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 1 周前</span><span>💰 €60K–80K</span>
-  </div>
-  <div class="company-section">
-    <h4>🏢 公司背景</h4>
-    <p>瑞典-芬兰工程与咨询集团（斯德哥尔摩纳斯达克上市，员工约 1.9 万），能源转型建模与电力市场建模是其咨询强项。维也纳办公室服务中东欧能源客户，是"能源 + 量化"的理想结合点。</p>
-  </div>
-  <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
-    <ul>
-      <li>构建能源转型与电力市场模型（电价预测、情景分析）</li>
-      <li>为能源客户提供投资与政策量化建议</li>
-      <li>数据分析、建模与报告交付</li>
-    </ul>
-  </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    能源行业 + 量化建模直接匹配量化分析师证；供应链/运营背景有助于理解能源价值链。
-  </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/energy-transition-modeller-full-time-position-40h-week-at-afry-4442575815" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=energy%20modeller&location=Wien%2C%20%C3%96sterreich" target="_blank">Energy Modeller in Wien</a></div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/senior-data-analyst-logistik-m-w-d-at-xxxldigital-%E2%80%93-part-of-xxxl-group-4465982007" target="_blank">查看职位</a>
 </div>
 
 <div class="job-card priority-low">
   <div class="job-header">
     <div>
-      <div class="job-title">Senior Category Manager with French — Fixed-Term (All Genders)</div>
-      <div class="job-company">zooplus</div>
+      <div class="job-title">Senior Expert* Market Risk Modelling</div>
+      <div class="job-company">BAWAG Group</div>
     </div>
-    <span class="match-badge match-low">匹配度 54%</span>
+    <span class="match-badge match-medium">匹配度 55%</span>
   </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 1 个月前</span><span>💰 €60K–85K</span>
-  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 6天前</span><span>💰 年薪估算 €70K–95K</span></div>
   <div class="company-section">
     <h4>🏢 公司背景</h4>
-    <p>慕尼黑总部的欧洲领先在线宠物用品零售商（1999 年成立，30 国销售，约 1.5 万 SKU），现属 Fressnapf 集团。维也纳设品类管理岗位，是"电商 + 采购/品类"的典型方向。</p>
+    <p>奥地利老牌银行（维也纳总部，2017年维也纳交易所上市），由 BAWAG 与 PSK 合并而来，员工数千，业务覆盖零售与企业银行。市场风险建模岗，纯量化方向，与你的量化分析师资格证直接对口，是金融领域的备选赛道。</p>
   </div>
   <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
+    <h4>📋 典型岗位职责（行业推断）</h4>
     <ul>
-      <li>管理品类组合、定价与供应商谈判</li>
-      <li>基于数据优化选品、库存与促销</li>
-      <li>协同法国市场团队（需法语）</li>
+      <li>开发与维护市场风险计量模型（VaR/压力测试等）</li>
+      <li>运用统计与金融数学方法校验模型</li>
+      <li>撰写风险报告，满足监管合规要求</li>
     </ul>
   </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    电商 + 品类/供应商管理匹配电商运营经验；注意该岗要求法语、且为固定期限合同。
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>量化分析 + 风险管理，专业对口</li><li>维也纳本地金融名企，稳定高薪</li></ul>
   </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/senior-category-manager-with-french-fix-term-contract-1-5-years-all-genders-at-zooplus-4440155102" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=category%20manager%20e-commerce&location=Wien%2C%20%C3%96sterreich" target="_blank">Category Manager E-commerce in Wien</a></div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/senior-expert-market-risk-modelling-at-bawag-group-4430375063" target="_blank">查看职位</a>
 </div>
 
 <div class="job-card priority-low">
   <div class="job-header">
     <div>
-      <div class="job-title">Principal Product Manager: Fulfillment Center</div>
-      <div class="job-company">gurkerl.at — Dein Besser-Als-Super-Markt</div>
+      <div class="job-title">Operational Excellence Specialist</div>
+      <div class="job-company">gurkerl.at</div>
     </div>
-    <span class="match-badge match-low">匹配度 52%</span>
+    <span class="match-badge match-medium">匹配度 50%</span>
   </div>
-  <div class="job-meta">
-    <span>📍 奥地利 维也纳</span><span>🕐 2 周前</span><span>💰 €85K–120K</span>
-  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 3天前</span><span>💰 年薪估算 €45K–65K</span></div>
   <div class="company-section">
     <h4>🏢 公司背景</h4>
-    <p>奥地利本土在线生鲜超市（捷克 Rohlik 集团旗下），维也纳电商履约代表企业。履约中心产品经理岗融合供应链、物流与产品数字化，是"电商 + 供应链数字化"的高阶方向。</p>
+    <p>奥地利本土在线生鲜电商（Rohlik Group 旗下品牌，2021年落地维也纳），主打"比超市更好"的当日达生鲜配送。运营卓越岗聚焦仓储、履约与流程优化，与你的电商运营 + 供应链管理背景交叉，是进入奥地利电商赛道的机会。</p>
   </div>
   <div class="jd-section">
-    <h4>📋 典型岗位职责（基于岗位名称的行业推断）</h4>
+    <h4>📋 典型岗位职责（行业推断）</h4>
     <ul>
-      <li>定义履约中心产品路线图（WMS、自动化、算法）</li>
-      <li>协同运营、供应链与工程团队交付</li>
-      <li>数据驱动决策与 KPI 优化</li>
+      <li>优化仓储与履约流程，提升运营效率</li>
+      <li>用数据识别瓶颈，推动持续改进</li>
+      <li>协同采购、物流与客服团队</li>
     </ul>
   </div>
-  <div class="match-points">
-    <h4>✅ 与用户背景的匹配点</h4>
-    电商履约 + 供应链数字化 + 数据驱动决策，契合电商运营与量化背景；Principal 级别匹配资深管理经验。
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>电商运营 + 供应链履约，双命中</li><li>奥地利本地，快速成长型公司</li></ul>
   </div>
-  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/principal-product-manager-fulfillment-center-at-gurkerl-at-4441247072" target="_blank">LinkedIn 直达 →</a>
-  <div class="search-link">🔍 搜索：<a href="https://www.linkedin.com/jobs/search/?keywords=e-commerce%20operations&location=Wien%2C%20%C3%96sterreich" target="_blank">E-commerce Operations in Wien</a></div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/operational-excellence-specialist-at-gurkerl-at-4468685873" target="_blank">查看职位</a>
 </div>
 
-<!-- ============ 汇总表 ============ -->
-<hr>
-<h2 class="section-title">📊 汇总表格</h2>
-<div style="overflow-x:auto;">
+<div class="job-card priority-low">
+  <div class="job-header">
+    <div>
+      <div class="job-title">Materialmanager – Strategische Disposition &amp; Supply Chain Prozesse (m/w/d)</div>
+      <div class="job-company">Rheinmetall</div>
+    </div>
+    <span class="match-badge match-medium">匹配度 55%</span>
+  </div>
+  <div class="job-meta"><span>📍 奥地利 维也纳</span><span>🕒 1天前</span><span>💰 年薪估算 €65K–85K</span></div>
+  <div class="company-section">
+    <h4>🏢 公司背景</h4>
+    <p>德国军工与工业集团（杜塞尔多夫总部，2023年升入 DAX），欧洲最大防务企业之一，同时供应汽车与工业零部件。战略物料与供应链流程管理岗，是典型的高级供应链管理职位，与你的供应链经理背景直接对口（注：国防行业属性需结合个人意向评估）。</p>
+  </div>
+  <div class="jd-section">
+    <h4>📋 典型岗位职责（行业推断）</h4>
+    <ul>
+      <li>负责战略性物料需求计划与供应链流程优化</li>
+      <li>管理物料可用性、库存与供应风险管理</li>
+      <li>推动供应链流程数字化与标准化</li>
+    </ul>
+  </div>
+  <div class="jd-section">
+    <h4>🎯 匹配点</h4>
+    <ul><li>供应链管理 + 流程优化，专业对口</li><li>集团规模大，供应链体系成熟</li></ul>
+  </div>
+  <a class="apply-btn" href="https://at.linkedin.com/jobs/view/materialmanager-strategische-disposition-und-supply-chain-prozesse-m-w-d-at-rheinmetall-4466971002" target="_blank">查看职位</a>
+</div>
+
+<div class="section-title">📊 汇总表</div>
 <table class="summary-table">
-  <thead>
-    <tr>
-      <th>优先级</th><th>公司</th><th>职位</th><th>匹配度</th><th>时效</th><th>年薪估算</th>
-    </tr>
-  </thead>
+  <thead><tr><th>优先级</th><th>公司</th><th>职位</th><th>匹配度</th><th>时效</th><th>年薪估算</th></tr></thead>
   <tbody>
-    <tr><td><span class="priority-tag p1">高</span></td><td>安德里茨 ANDRITZ</td><td>Division &amp; Project Procurement Manager</td><td>78%</td><td>4 天前</td><td>€65K–95K</td></tr>
-    <tr><td><span class="priority-tag p1">高</span></td><td>Exyte</td><td>Project Procurement Manager</td><td>72%</td><td>2 周前</td><td>€65K–90K</td></tr>
-    <tr><td><span class="priority-tag p1">高</span></td><td>Inverto (BCG)</td><td>Consultant Procurement / SCM</td><td>70%</td><td>2 周前</td><td>€70K–100K</td></tr>
-    <tr><td><span class="priority-tag p1">高</span></td><td>西门子 Siemens</td><td>Senior Commercial Project Manager</td><td>68%</td><td>1 天前</td><td>€75K–100K</td></tr>
-    <tr><td><span class="priority-tag p1">高</span></td><td>Enilive</td><td>Procurement Specialist</td><td>62%</td><td>3 周前</td><td>€55K–70K</td></tr>
-    <tr><td><span class="priority-tag p2">中</span></td><td>Accenture DACH</td><td>Consultant/Manager Sourcing &amp; Procurement</td><td>66%</td><td>2 天前</td><td>€75K–100K</td></tr>
-    <tr><td><span class="priority-tag p2">中</span></td><td>GE HealthCare</td><td>Indirect Contracting Team Leader</td><td>62%</td><td>2 天前</td><td>€70K–90K</td></tr>
-    <tr><td><span class="priority-tag p2">中</span></td><td>Rheinmetall</td><td>Teamleiter Strategischer Einkauf</td><td>60%</td><td>2 个月前</td><td>€70K–90K</td></tr>
-    <tr><td><span class="priority-tag p2">中</span></td><td>Axpo Group</td><td>Middle Office Operations Analyst CEE</td><td>56%</td><td>2 周前</td><td>€55K–75K</td></tr>
-    <tr><td><span class="priority-tag p2">中</span></td><td>GE Vernova</td><td>Project Manager Energieinfrastruktur</td><td>56%</td><td>2 周前</td><td>€80K–110K</td></tr>
-    <tr><td><span class="priority-tag p1">高</span></td><td>Circly GmbH</td><td>Data Scientist Forecasting &amp; Demand Planning</td><td>70%</td><td>1 周前</td><td>€60K–85K</td></tr>
-    <tr><td><span class="priority-tag p2">中</span></td><td>BCG X</td><td>Forward Deployed AI Scientist Ops &amp; Optimization</td><td>66%</td><td>2 周前</td><td>€80K–130K+</td></tr>
-    <tr><td><span class="priority-tag p2">中</span></td><td>waterdrop®</td><td>Supply Chain Manager (B2B Order Mgmt)</td><td>64%</td><td>6 天前</td><td>€60K–85K</td></tr>
-    <tr><td><span class="priority-tag p2">中</span></td><td>AFRY</td><td>Energy Transition / Power Market Modeller</td><td>60%</td><td>1 周前</td><td>€60K–80K</td></tr>
-    <tr><td><span class="priority-tag p3">低</span></td><td>zooplus</td><td>Senior Category Manager (French)</td><td>54%</td><td>1 个月前</td><td>€60K–85K</td></tr>
-    <tr><td><span class="priority-tag p3">低</span></td><td>gurkerl.at</td><td>Principal Product Manager Fulfillment</td><td>52%</td><td>2 周前</td><td>€85K–120K</td></tr>
+    <tr><td>🥇</td><td>Borouge International Europe</td><td>Group Expert Digitalization Produce to Supply</td><td>92%</td><td>4天前</td><td>€75K–95K</td></tr>
+    <tr><td>🥇</td><td>Exyte</td><td>Project Procurement Manager</td><td>82%</td><td>2天前</td><td>€70K–90K</td></tr>
+    <tr><td>🥇</td><td>McKinsey</td><td>Experienced Consultant SCM</td><td>80%</td><td>2天前</td><td>€100K–140K</td></tr>
+    <tr><td>🥇</td><td>Mercury Engineering</td><td>OFCI Lead</td><td>78%</td><td>4天前</td><td>€70K–90K</td></tr>
+    <tr><td>🥇</td><td>BCG X</td><td>Forward Deployed AI Scientist Ops &amp; Optimization</td><td>76%</td><td>9小时前</td><td>€85K–130K</td></tr>
+    <tr><td>🥇</td><td>Siemens Energy</td><td>Projektleiter Elektrifizierung</td><td>75%</td><td>3天前</td><td>€70K–90K</td></tr>
+    <tr><td>🥇</td><td>Axpo Group</td><td>Middle Office Operations Analyst CEE</td><td>72%</td><td>3天前</td><td>€55K–75K</td></tr>
+    <tr><td>🥇</td><td>Marsh</td><td>Broker Construction and Energy &amp; Power</td><td>68%</td><td>5天前</td><td>€65K–85K+</td></tr>
+    <tr><td>🥈</td><td>Inverto (BCG)</td><td>Consultant Procurement / SCM</td><td>68%</td><td>1天前</td><td>€65K–90K</td></tr>
+    <tr><td>🥈</td><td>Accenture DACH</td><td>Consultant/Manager Sourcing &amp; Procurement</td><td>64%</td><td>2天前</td><td>€70K–95K</td></tr>
+    <tr><td>🥈</td><td>Horváth</td><td>Consultant Procurement Transformation</td><td>60%</td><td>4天前</td><td>€60K–85K</td></tr>
+    <tr><td>🥉</td><td>XXXLdigital</td><td>Senior Data Analyst Logistik</td><td>62%</td><td>4天前</td><td>€55K–75K</td></tr>
+    <tr><td>🥉</td><td>wienerberger</td><td>Team Lead &amp; PO E-Commerce Platform</td><td>60%</td><td>1天前</td><td>€65K–85K</td></tr>
+    <tr><td>🥉</td><td>BAWAG Group</td><td>Senior Expert Market Risk Modelling</td><td>55%</td><td>6天前</td><td>€70K–95K</td></tr>
+    <tr><td>🥉</td><td>Rheinmetall</td><td>Materialmanager Strategische Disposition</td><td>55%</td><td>1天前</td><td>€65K–85K</td></tr>
+    <tr><td>🥉</td><td>gurkerl.at</td><td>Operational Excellence Specialist</td><td>50%</td><td>3天前</td><td>€45K–65K</td></tr>
+    <tr><td>📎</td><td>GE Vernova</td><td>Project Manager Energieinfrastruktur</td><td>—</td><td>5天前</td><td>€75K–95K</td></tr>
+    <tr><td>📎</td><td>APG Austrian Power Grid</td><td>Teamleitung Leitungsbau</td><td>—</td><td>6天前</td><td>€70K–90K</td></tr>
+    <tr><td>📎</td><td>PÜSPÖK Erneuerbare Energie</td><td>Teamleiter Projektentwicklung Windkraft</td><td>—</td><td>3天前</td><td>€65K–85K</td></tr>
+    <tr><td>📎</td><td>REXEL Austria</td><td>Product Owner E-Commerce</td><td>—</td><td>3天前</td><td>€55K–75K</td></tr>
   </tbody>
 </table>
-</div>
 
-<!-- ============ 行动建议 ============ -->
-<h2 class="section-title">💡 行动建议</h2>
+<div class="section-title">💡 行动建议 &amp; 德语/签证提示</div>
 <div class="action-box">
-  <strong>🎯 本周重点投递（按 ROI 排序）：</strong><br>
-  ① <strong>安德里茨 Division &amp; Project Procurement Manager</strong> — 能源装备 + 采购 + Division 级，与画像最贴合，建议最先投。<br>
-  ② <strong>Circly Data Scientist（需求预测）</strong> — 供应链 × 量化 × 零售的交叉点，量化分析师证可直接变现。<br>
-  ③ <strong>Exyte / 西门子</strong> — 能源密集型 EPC 与工业商务项目管理，供应链背景可直接迁移。<br>
-  ④ <strong>Inverto / Accenture 采购咨询</strong> — 若考虑咨询赛道，这两家门槛与回报均衡，管理经验是差异化优势。<br>
+  <h4>🎯 本周行动建议</h4>
+  <ul>
+    <li><strong>优先投递（3天内）</strong>：Borouge（供应链数字化，最核心匹配）、Exyte（项目采购）、Mercury OFCI Lead——能源/工业 EPC 的采购与供应链岗最贴近你的主业。</li>
+    <li><strong>咨询赛道窗口</strong>：BCG X 的 AI Scientist 岗 9 小时前刚发布，量化 + 运营优化是你的差异化优势，建议第一时间跟进。</li>
+    <li><strong>能源 + 量化双修</strong>：Axpo 的中台运营分析岗是进入能源交易的跳板，可结合量化分析师资格证突出优势。</li>
+  </ul>
 </div>
 <div class="action-box">
-  <strong>🇩🇪 德语与签证提示：</strong><br>
-  • 大量奥地利岗位为德语（m/w/d）职位，<strong>德语 B2+ 是硬门槛</strong>；英语岗位集中在能源交易、数据科学、咨询。<br>
-  • 非 EU/EEA 公民需 <strong>Rot-Weiß-Rot 卡（RWR Card）</strong> 或欧盟蓝卡；管理岗年薪 ≥ €60K 通常满足"紧缺职业"或"高薪"门槛。<br>
-  • 奥地利求职常用平台：LinkedIn、karriere.at、AMS（劳工局）、devjobs.at（IT）。<br>
-  • 建议在简历中显式标注德语等级与当前签证状态，提升初筛通过率。
+  <h4>🇩🇪 德语 &amp; 签证提示</h4>
+  <ul>
+    <li>多数采购/供应链岗位标注 (m/w/d) 且 JD 为德语，德语 B2 以上是隐性门槛；Marsh、Axpo、McKinsey、BCG 等国际公司可英语办公。</li>
+    <li>奥地利工作许可：非欧盟公民需申请 <strong>Rot-Weiß-Rot Karte（红白红卡）</strong>，供应链经理属紧缺职业清单，量化/数据技能可加分。</li>
+    <li>投递时建议同时准备德语 + 英语双版本简历，突出 20 人团队管理与量化分析师资格证两项差异化标签。</li>
+  </ul>
 </div>
 
 <div class="note-box">
   <strong>📌 重要说明：</strong><br>
   ① 年薪为基于维也纳市场行情的估算，非官方薪资范围。<br>
   ② 岗位职责描述基于岗位名称和公司类型的行业典型要求，非 LinkedIn 原文（LinkedIn 需登录查看完整 JD）。<br>
-  ③ 点击"LinkedIn 直达"按钮登录后即可看到完整职位描述和直接投递入口。<br>
-  ④ 数据采集时间：2026年9月14日 09:03（欧洲时间）。岗位可能随时下架。
+  ③ 点击"查看职位"登录后即可看到完整职位描述和直接投递入口。<br>
+  ④ 数据采集时间：2026年9月21日。岗位可能随时下架。
 </div>
 </div>
 <footer>
-  <p>数据来源：LinkedIn Jobs · 采集时间 2026年9月14日</p>
-  <p>采购研究中心 · 内部参考资料 · 共扫描 7 组关键词 · 筛选 Top 16 岗位</p>
+  <p>数据来源：LinkedIn Jobs · 采集时间 2026年9月21日 · 共检索 10 组关键词</p>
+  <p>采购研究中心 · 内部参考资料</p>
 </footer>
 </body>
 </html>
